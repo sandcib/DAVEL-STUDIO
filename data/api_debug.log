@@ -1,0 +1,20 @@
+[2026-03-31 16:34:49] >> Request: check_session | URL: https://cusmo84.online/api/rental_bridge_api.php
+[2026-03-31 16:36:53] >> Request: check_session | URL: https://cusmo84.online/api/rental_bridge_api.php
+[2026-03-31 16:37:21] >> Request: check_session | URL: https://cusmo84.online/api/rental_bridge_api.php
+[2026-03-31 16:37:21] >> Request: login | URL: https://cusmo84.online/api/rental_bridge_api.php
+[2026-03-31 16:37:21] << Response: login | HTTP: 200 | Dur: 0.38s | JSON: OK
+[2026-03-31 16:37:22] << Response: check_session | HTTP: 200 | Dur: 0.24s | JSON: OK
+[2026-03-31 16:37:22] >> Request: check_session | URL: https://cusmo84.online/api/rental_bridge_api.php
+[2026-03-31 16:37:22] << Response: check_session | HTTP: 200 | Dur: 0.226s | JSON: OK
+[2026-03-31 16:37:50] >> Request: get_machines | URL: https://cusmo84.online/api/rental_bridge_api.php
+[2026-03-31 16:37:51] << Response: get_machines | HTTP: 200 | Dur: 0.198s | JSON: OK
+[2026-03-31 16:41:11] >> Request: check_session | URL: https://cusmo84.online/api/rental_bridge_api.php
+[2026-03-31 16:41:12] << Response: check_session | HTTP: 200 | Dur: 0.259s | JSON: OK
+[2026-03-31 16:41:17] >> Request: get_machines | URL: https://cusmo84.online/api/rental_bridge_api.php
+[2026-03-31 16:41:18] << Response: get_machines | HTTP: 200 | Dur: 0.596s | JSON: OK
+[2026-03-31 16:41:37] >> Request: my_rentals | URL: https://cusmo84.online/api/rental_bridge_api.php
+[2026-03-31 16:41:38] << Response: my_rentals | HTTP: 200 | Dur: 0.378s | JSON: OK
+[2026-03-31 16:41:38] >> Request: get_machines | URL: https://cusmo84.online/api/rental_bridge_api.php
+[2026-03-31 16:41:39] << Response: get_machines | HTTP: 200 | Dur: 0.254s | JSON: OK
+[2026-03-31 17:30:34] >> Request: get_machines | URL: https://cusmo84.online/api/rental_bridge_api.php
+[2026-03-31 17:30:34] << Response: get_machines | HTTP: 200 | Dur: 0.264s | JSON: OK
